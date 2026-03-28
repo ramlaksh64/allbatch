@@ -1,0 +1,15 @@
+<html>
+	<head>
+		<title>	Ooty </title>
+	</head>
+	<body>
+		<form>
+			<select>
+				<option> Yes </option>
+				<option> No </option>
+			</select>
+			
+		</form>
+	</body>
+</html>
+		

@@ -1,0 +1,22 @@
+<html>
+	<head>
+		<title> RajaDurai Biriyani Shop </title>
+	</head>
+	<body>
+		<script>
+			var a = 1, b =10, c = 5;
+			if((a < b) && (a < c)) // 1 < 10 && 1 < 5
+			{
+				document.write("A is Lesser ");
+			}
+			else if((b < a) && (b < c))
+			{
+				document.write("A is Lesser");
+			}
+			else
+			{
+				document.write("C is Lesser");
+			}
+		</script>
+	</body>
+</html>
